@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Hi, I'm Jorge</h1>
 <p align="center">
-  <a href="#projects">Work</a> · <a href="https://jorgecardete.com/">Website</a> · <a href="https://www.linkedin.com/in/jorgecardetellamas/">LinkedIn</a>
+  <a href="https://jorgecardete.com/">Website</a> · <a href="https://medium.com/@jorgecardete">Medium</a> · <a href="https://www.linkedin.com/in/jorgecardetellamas/">LinkedIn</a>
 </p>
 
 I'm an engineer based in Madrid and part of Nova and Exponential. Most of my work lives in private repos.
@@ -26,13 +26,9 @@ I learn fast, mostly by building. I started in deep learning, moved into full-st
 <p><img src="./assets/experience/community.png" alt="" align="left" width="32" height="56"><strong>Community Manager</strong><br><sub>FTT DAO · Aug 2022 &ndash; Nov 2022</sub></p>
 </blockquote>
 
-<details>
-<summary>Selected public projects</summary>
+## Hobbies
 
-- [Price scraper](https://github.com/The-Deep-Hub/product-scraper-comparison) A distributed scraper that compares prices across hardware stores, built with Rust and RabbitMQ. I wrote the backend.
-- [Voice agent coach](https://github.com/Jorgecardetegit/moggers): A hackathon project that reviews a sales agent's calls and helps it improve.
-- [X-Ray](https://github.com/xakal-hs/hackspain): A financial health score and early alerts for small businesses. Our team built it at HackSpain 2026, and I worked on the chat assistant and deployment.
-- [Blood cell classifier](https://huggingface.co/JorgeGIT/finetuned-Leukemia-cell): A fine-tuned vision model with 2,900+ all-time downloads on Hugging Face.
-- [jorgecardete.com](https://jorgecardete.com/): My site, where I write about AI and engineering. [Source code](https://github.com/Jorgecardetegit/jorgecardete.com).
-
-</details>
+<picture>
+  <source media="(min-width: 1012px)" srcset="./assets/hobbies/pixel-hobbies-wide.png">
+  <img src="./assets/hobbies/pixel-hobbies-compact.png" alt="Chess, Running, Calisthenics, Diving, Horse Riding and Climbing in pixel art">
+</picture>
