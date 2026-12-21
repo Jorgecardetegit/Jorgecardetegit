@@ -29,5 +29,3 @@ I founded and edited [The Deep Hub](https://medium.com/thedeephub), a publicatio
 - [jorgecardete.com](https://jorgecardete.com/): My site, where I write about AI and engineering. [Source code](https://github.com/Jorgecardetegit/jorgecardete.com).
 
 </details>
-
-[LinkedIn](https://www.linkedin.com/in/jorgecardetellamas/) · [jorgecardete@gmail.com](mailto:jorgecardete@gmail.com)
