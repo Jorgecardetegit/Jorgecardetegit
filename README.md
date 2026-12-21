@@ -40,12 +40,15 @@ I learn fast, mostly by building. I started in deep learning, moved into full-st
   </picture>
 </h2>
 
-<blockquote>
-<h3><img src="./assets/experience/growth.png" alt="" align="left" width="38" height="66">Growth Engineer<br><sub><sub>Bit2Me · Aug 2026 &ndash; Present</sub></sub></h3>
-<h3><img src="./assets/experience/science.png" alt="" align="left" width="38" height="66">Data Scientist<br><sub><sub>Axpe Consulting · Apr 2024 &ndash; Jan 2025</sub></sub></h3>
-<h3><img src="./assets/experience/analytics.png" alt="" align="left" width="38" height="66">Data Analyst<br><sub><sub>Medtronic · Apr 2023 &ndash; Apr 2024</sub></sub></h3>
-<h3><img src="./assets/experience/community.png" alt="" align="left" width="38" height="66">Community Manager<br><sub><sub>FTT DAO · Aug 2022 &ndash; Nov 2022</sub></sub></h3>
-</blockquote>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="./assets/experience/work-desktop-dark.png 2x">
+    <source media="(min-width: 1012px)" srcset="./assets/experience/work-desktop-light.png 2x">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience/work-compact-dark.png 2x">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/experience/work-compact-light.png 2x">
+    <img src="./assets/experience/work-compact-default.png" alt="Growth Engineer: Bit2Me · Aug 2026 – Present; Data Scientist: Axpe Consulting · Apr 2024 – Jan 2025; Data Analyst: Medtronic · Apr 2023 – Apr 2024; Community Manager: FTT DAO · Aug 2022 – Nov 2022">
+  </picture>
+</p>
 
 <a name="hobbies"></a>
 <h2 align="center">
