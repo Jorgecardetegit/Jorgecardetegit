@@ -41,10 +41,10 @@ I learn fast, mostly by building. I started in deep learning, moved into full-st
 </h2>
 
 <blockquote>
-<p><img src="./assets/experience/growth.png" alt="" align="left" width="32" height="56"><strong>Growth Engineer</strong><br><sub>Bit2Me · Aug 2026 &ndash; Present</sub></p>
-<p><img src="./assets/experience/science.png" alt="" align="left" width="32" height="56"><strong>Data Scientist</strong><br><sub>Axpe Consulting · Apr 2024 &ndash; Jan 2025</sub></p>
-<p><img src="./assets/experience/analytics.png" alt="" align="left" width="32" height="56"><strong>Data Analyst</strong><br><sub>Medtronic · Apr 2023 &ndash; Apr 2024</sub></p>
-<p><img src="./assets/experience/community.png" alt="" align="left" width="32" height="56"><strong>Community Manager</strong><br><sub>FTT DAO · Aug 2022 &ndash; Nov 2022</sub></p>
+<h3><img src="./assets/experience/growth.png" alt="" align="left" width="38" height="66">Growth Engineer<br><sub><sub>Bit2Me · Aug 2026 &ndash; Present</sub></sub></h3>
+<h3><img src="./assets/experience/science.png" alt="" align="left" width="38" height="66">Data Scientist<br><sub><sub>Axpe Consulting · Apr 2024 &ndash; Jan 2025</sub></sub></h3>
+<h3><img src="./assets/experience/analytics.png" alt="" align="left" width="38" height="66">Data Analyst<br><sub><sub>Medtronic · Apr 2023 &ndash; Apr 2024</sub></sub></h3>
+<h3><img src="./assets/experience/community.png" alt="" align="left" width="38" height="66">Community Manager<br><sub><sub>FTT DAO · Aug 2022 &ndash; Nov 2022</sub></sub></h3>
 </blockquote>
 
 <a name="hobbies"></a>
