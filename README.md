@@ -67,5 +67,11 @@ I learn fast, mostly by building. I started in deep learning, moved into full-st
 ---
 
 <p align="center">
-  <a href="https://jorgecardete.com/en/game/"><img src="./assets/play-my-game.png" alt="Play the platform game on jorgecardete.com" width="392"></a>
+  <a href="https://jorgecardete.com/en/game/">
+    <picture>
+      <source media="(min-width: 1012px)" srcset="./assets/play-my-game-wide.png 2x">
+      <source srcset="./assets/play-my-game.png 2.285714x">
+      <img src="./assets/play-my-game.png" alt="Play the platform game on jorgecardete.com">
+    </picture>
+  </a>
 </p>
