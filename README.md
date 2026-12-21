@@ -12,6 +12,11 @@ I learn fast, mostly by building. I started in deep learning, moved into full-st
 
 ## Work and startups
 
+<p align="center">
+  <a href="https://bit2me.com/en"><img src="./assets/work/bit2me.png" alt="Bit2Me" width="46%"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/posts/jorgecardetellamas_today-we-are-launching-the-beta-version-of-activity-7399511586815537152-0lS2"><img src="./assets/work/zapic.png" alt="Zapic" width="46%"></a><br>
+  <a href="https://birdeye.so/data-api/blog/detail/powering-token-safety-alpha-discovery-how-xfractal-uses-birdeye-data-services"><img src="./assets/work/fractal.png" alt="Fractal" width="46%"></a>&nbsp;&nbsp;<a href="https://grupocardeteventures.es/"><img src="./assets/work/grupo-cardete.png" alt="Grupo Cardete Ventures" width="46%"></a>
+</p>
+
 - **Bit2Me:** I build tools for growth and acquisition experiments.
 - **Zapic:** I co-founded Zapic and designed the platform behind AI agents that research, write and publish social content, using NestJS, Temporal and pgvector.
 - **Fractal:** I was a founding engineer and helped build an AI trading terminal on Solana with Rust and TypeScript.
