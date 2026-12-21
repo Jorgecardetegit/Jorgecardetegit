@@ -10,14 +10,14 @@ I'm an engineer based in Madrid and part of Nova and Exponential. Most of my wor
 
 I learn fast, mostly by building. I started in deep learning, moved into full-stack development, and now work on product and growth. I like building products and figuring out how to get people to use them.
 
-## Projects
+## Startups
 
 <p align="center">
   <a href="https://medium.com/thedeephub"><img src="./assets/work/the-deep-hub.png" alt="The Deep Hub" width="46%"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/posts/jorgecardetellamas_today-we-are-launching-the-beta-version-of-activity-7399511586815537152-0lS2"><img src="./assets/work/zapic.png" alt="Zapic" width="46%"></a><br>
   <a href="https://birdeye.so/data-api/blog/detail/powering-token-safety-alpha-discovery-how-xfractal-uses-birdeye-data-services"><img src="./assets/work/fractal.png" alt="Fractal" width="46%"></a>&nbsp;&nbsp;<a href="https://grupocardeteventures.es/"><img src="./assets/work/grupo-cardete.png" alt="Grupo Cardete Ventures" width="46%"></a>
 </p>
 
-## Experience
+## Work Experience
 
 <blockquote>
 <p><img src="./assets/experience/growth.png" alt="" align="left" width="32" height="56"><strong>Growth Engineer</strong><br><sub>Bit2Me · Aug 2026 &ndash; Present</sub></p>
