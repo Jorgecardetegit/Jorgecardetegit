@@ -1,7 +1,11 @@
-<p align="center">
-  <img src="https://jorgecardete.com/favicon.png" alt="Pixel icon from jorgecardete.com" width="44" height="44">
-</p>
-<h1 align="center">Hi, I'm Jorge</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="./assets/header-bg-dark-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-bg-dark-compact.png">
+    <source media="(min-width: 1012px)" srcset="./assets/header-bg-light-wide.png">
+    <img src="./assets/header-bg-light-compact.png" alt="Hi, I'm Jorge" width="812">
+  </picture>
+</h1>
 <p align="center">
   <img src="./assets/header-rule.png" alt="" width="114" height="2"><br>
   <a href="https://jorgecardete.com/"><img src="./assets/header-website.png" alt="Website" width="74" height="26"></a>&nbsp;<a href="https://medium.com/@jorgecardete"><img src="./assets/header-medium.png" alt="Medium" width="70" height="26"></a>&nbsp;<a href="https://www.linkedin.com/in/jorgecardetellamas/"><img src="./assets/header-linkedin.png" alt="LinkedIn" width="80" height="26"></a>
