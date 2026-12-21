@@ -11,9 +11,9 @@
   <a href="https://jorgecardete.com/"><img src="./assets/header-website.png" alt="Website" width="74" height="26"></a>&nbsp;<a href="https://medium.com/@jorgecardete"><img src="./assets/header-medium.png" alt="Medium" width="70" height="26"></a>&nbsp;<a href="https://www.linkedin.com/in/jorgecardetellamas/"><img src="./assets/header-linkedin.png" alt="LinkedIn" width="80" height="26"></a>
 </p>
 
-I'm an engineer based in Madrid and part of Nova and Exponential. Most of my work lives in private repos.
+I'm an engineer and founder based in Madrid. These last years most of my work lives in private repos so you won't see a lot of stuff in here :(.
 
-I learn fast, mostly by building. I started in deep learning, moved into full-stack development, and now work on product and growth. I like building products and figuring out how to get people to use them.
+I learn fast, mostly by building. I started in deep learning, moved into full-stack development, and now work on product and growth. I like building products and figuring out how to get people to use them 😁.
 
 <a name="startups"></a>
 <h2 align="center">
