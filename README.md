@@ -3,7 +3,8 @@
 </p>
 <h1 align="center">Hi, I'm Jorge</h1>
 <p align="center">
-  <a href="https://jorgecardete.com/">Website</a> · <a href="https://medium.com/@jorgecardete">Medium</a> · <a href="https://www.linkedin.com/in/jorgecardetellamas/">LinkedIn</a>
+  <img src="./assets/header-rule.png" alt="" width="114" height="2"><br>
+  <a href="https://jorgecardete.com/"><img src="./assets/header-website.png" alt="Website" width="74" height="26"></a>&nbsp;<a href="https://medium.com/@jorgecardete"><img src="./assets/header-medium.png" alt="Medium" width="70" height="26"></a>&nbsp;<a href="https://www.linkedin.com/in/jorgecardetellamas/"><img src="./assets/header-linkedin.png" alt="LinkedIn" width="80" height="26"></a>
 </p>
 
 I'm an engineer based in Madrid and part of Nova and Exponential. Most of my work lives in private repos.
