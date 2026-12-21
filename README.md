@@ -63,3 +63,9 @@ I learn fast, mostly by building. I started in deep learning, moved into full-st
   <img src="./assets/hobbies-centered-compact.png" alt="Chess, Running, Calisthenics, Diving, Horse Riding and Climbing in pixel art">
 </picture>
 </p>
+
+---
+
+<p align="center">
+  <a href="https://jorgecardete.com/en/game/"><img src="./assets/play-my-game.png" alt="Play the platform game on jorgecardete.com" width="392"></a>
+</p>
